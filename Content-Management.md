@@ -70,3 +70,43 @@ Example data:
 ## Locales
 
 The `locales` directory is responsible for language specific, site wide copy. This covers thing like link text, page title, and body copy. Supported languages are denoted by filename, using [ISO Language Code](https://www.w3schools.com/tags/ref_language_codes.asp) as naming convention (e.g. `en.json` for English, `de.json` for German).
+
+### Examples
+
+Key | Value
+--- | ---
+`bathroom` | The example of `bathroom` is reference to a `handle` value (e.g. `body`, `tooth-paste`).
+`title` | The subject of the content (e.g. `Bathroom`, `Toothpaste`).
+`body` | The copy or content of the subject (e.g. `Reducing waste in...`).
+
+Example data:
+```json
+{
+  "links": {
+    "home": "Home",
+    "share": "Share"
+  },
+  "index": {
+    "title": "Lets get started",
+    "body": "Mingle around and find alternatives for..."
+  },
+  "topic": {
+    "bathroom": {
+      "title": "Bathroom",
+      "body": "Reducing waste in the bathroom is one of the..."
+    }
+  },
+  "category": {
+    "body": {
+      "title": "Body",
+      "body": "Body testing"
+    }
+  },
+  "subCategory": {
+    "tooth-paste": {
+      "title": "Toothpaste",
+      "body": "Alternative toothpastes are available as paste..."
+    }
+  }
+}
+```
