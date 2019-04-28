@@ -14,7 +14,7 @@ Key | Value
 `color` | The primary global color value (e.g. `#B6D7D8`).
 `imageHero` | The filename of hero image in `./assets/` (e.g. `svg/bodyHero.svg`).
 `imageIcon` | The filename of icon image in `./assets/` (e.g. `svg/bodyIcon.svg`).
-`category` | A collection of `handle` values from `.data/category` (e.g. `body`, 'dental`).
+`category` | A collection of `handle` values from `.data/category` (e.g. `body`, `dental`).
 
 Example data:
 ```json
@@ -36,7 +36,7 @@ Example data:
 Key | Value
 --- | ---
 `handle` | A standardized naming convention to reference content by (e.g. `body`, `dental`).
-`subCategory` | A collection of `handle` values from `.data/subCategory` (e.g. `floss`, 'mouth-wash`).
+`subCategory` | A collection of `handle` values from `.data/subCategory` (e.g. `floss`, `mouth-wash`).
 
 Example data:
 ```json
