@@ -1,6 +1,6 @@
 # Overview
 
-The content structure of [zero-waste-love/app](https://github.com/zero-waste-love/app) is broken down into three key areas—`./data/`, `./locales/`, and [Shopify Admin](https://zero-waste-love.myshopify.com/admin).
+The content structure of [zero-waste-love/app](https://github.com/zero-waste-love/app) is broken down into three key areas—[data](https://github.com/zero-waste-love/app/tree/master/data), [locales](https://github.com/zero-waste-love/app/tree/master/locales), and [Shopify Admin](https://zero-waste-love.myshopify.com/admin).
 
 ## Data
 
