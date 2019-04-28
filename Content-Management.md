@@ -110,3 +110,40 @@ Example data:
   }
 }
 ```
+
+## Shopify Admin
+
+The use of [Shopify Admin](https://zero-waste-love.myshopify.com/admin) is only concerned with creating, updating, or deleting _Pins_. _Pins_ will be referred to as _Products_, when concerning Shopify.
+
+### Products
+
+The [Products](https://zero-waste-love.myshopify.com/admin/products) section is a large catalog to organize _Pins_ (e.g. blogs, products, shops). The strategy is to leverage the dynamic querying of products by tag(s).
+
+### Product Configuration
+
+The following fields are required: **Title**, **Description**, **Images**, **Product availability**, **Organization**, **Tags**.
+
+**Title:** The subject of the content (e.g. `DIY Toothpaste`, `Limelight`).
+
+**Description:** The following key / value pair must be inserted into a [table](https://help.shopify.com/en/manual/productivity-tools/rich-text-editor#insert-tables-with-the-rich-text-editor-desktop-specific). 
+
+Key | Value
+--- | ---
+`author` | The title or name of origin (e.g. `Lush`, `happybrush`).
+`authorWebsite` | The [url](https://en.wikipedia.org/wiki/URL) of origin  (e.g. `https://nowaste.com`, `https://www.gozero.com/blog`).
+`body` | The copy or content of the subject (e.g. `Best waste saver...`).
+
+**Images:** The accompanying image. Note: Only the first image is used.
+
+**Product availability:** Click _Manage_ and confirm _Storefront_ is checked.
+
+**Organization:** _Product type_ value must match a subCategory `handle` (e.g. `tooth-paste`, `floss`).
+
+**Tags:**
+
+Key | Value
+--- | ---
+`lang__` | The [ISO Language Code](https://www.w3schools.com/tags/ref_language_codes.asp) of content (e.g. `lang__en`, `lang__de`).
+`country__` | The [ISON Country Code](https://www.w3schools.com/tags/ref_country_codes.asp) of product location (e.g. `country__us`, `country__de`).
+`source__` | The physical presence of product, either `online` or `local` (e.g. `source__online`, `source__local`).
+`type__` | The category of product (e.g. `type__shop`, `type__diy`).
