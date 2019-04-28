@@ -139,7 +139,7 @@ Key | Value
 
 **Organization:** _Product type_ value must match a subCategory `handle` (e.g. `tooth-paste`, `floss`).
 
-**Tags:**
+**Tags:** Consistent tagging conventions allows for the dynamic querying of products specific to user preference.
 
 Key | Value
 --- | ---
