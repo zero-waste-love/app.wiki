@@ -66,3 +66,7 @@ Example data:
   "imageIcon": ""
 }
 ```
+
+## Locales
+
+The `locales` directory is responsible for language specific, site wide copy. This covers thing like link text, page title, and body copy. Supported languages are denoted by filename, using [ISO Language Code](https://www.w3schools.com/tags/ref_language_codes.asp) as naming convention (e.g. `en.json` for English, `de.json` for German).
