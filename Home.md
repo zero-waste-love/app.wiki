@@ -1,6 +1,6 @@
 # Welcome 🎉
 
-These wikis serve as a place for general and feature specific documentation, organizational procedures, and related guides.
+These wikis serve as a place for general and feature specific documentation, operational procedures, and other insight guides.
 
 ## Table of Content
 
