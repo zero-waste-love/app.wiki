@@ -20,7 +20,7 @@ Example data:
 ```json
 {
   "handle": "bathroom",
-  "color": "#B6D7D8",
+  "color": "255, 255, 255",
   "imageHero": "",
   "imageIcon": "",
   "category": [
