@@ -11,7 +11,7 @@ The `data` directory is responsible for things like site structure (e.g. which `
 Key | Value
 --- | ---
 `handle` | A standardized naming convention to reference content by (e.g. `bathroom`, `living-room`).
-`color` | The primary global color value (e.g. `#B6D7D8`).
+`color` | The primary global [rgb](https://developer.mozilla.org/en-US/docs/Glossary/RGB) color value (e.g. `255, 255, 255`).
 `imageHero` | The filename of hero image in `./assets/` (e.g. `svg/bodyHero.svg`).
 `imageIcon` | The filename of icon image in `./assets/` (e.g. `svg/bodyIcon.svg`).
 `category` | A collection of `handle` values from `.data/category` (e.g. `body`, `dental`).
